@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>EDUCATIC</title>
+    <link rel="stylesheet" href="CSSPreguntas.css">
+    <script src="JavaScriptProyecto.js"></script>
+</head>
+<body>
+
+<div class="tarjeta-test">
+    <div class="indicador">Pregunta 10 de 10</div>
+
+    <h1>¿Qué documento define los procedimientos a seguir en caso de fallo de seguridad?:</h1>
+
+    <div class="cuadricula">
+        <input type="radio" name="p1" id="correcta" class="entrada-quiz">
+        <label for="correcta" class="caja" onclick="sumarPunto(true)">El plan de contingencia</label>
+
+        <input type="radio" name="p1" id="opc-b" class="entrada-quiz incorrecta">
+        <label for="opc-b" class="caja" onclick="sumarPunto(false)">El procedimiento de inventariado de activos TIC</label>
+
+        <input type="radio" name="p1" id="opc-c" class="entrada-quiz incorrecta">
+        <label for="opc-c" class="caja" onclick="sumarPunto(false)">El plan de mantenimiento preventivo del sistema</label>
+
+        <input type="radio" name="p1" id="opc-d" class="entrada-quiz incorrecta">
+        <label for="opc-d" class="caja" onclick="sumarPunto(false)">La política de seguridad de la información</label>
+    </div>
+
+    <br>
+    <a href="Resultados.html" class="boton-siguiente">Siguiente pregunta →</a>
+</div>
+
+</body>
+</html>

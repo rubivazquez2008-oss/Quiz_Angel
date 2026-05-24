@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>EDUCATIC</title>
+    <link rel="stylesheet" href="CSSPreguntas.css">
+    <script src="JavaScriptProyecto.js"></script>
+</head>
+<body>
+
+<div class="tarjeta-test">
+    <div class="indicador">Pregunta 5 de 10</div>
+
+    <h1>¿Qué problema de rendimiento tiene el RAID 4 qué soluciona el RAID 5?</h1>
+
+    <div class="cuadricula">
+        <input type="radio" name="p1" id="correcta" class="entrada-quiz">
+        <label for="correcta" class="caja" onclick="sumarPunto(true)">En RAID 4, la paridad se guarda en un solo disco dedicado, creando un cuello de botella en escritura; RAID 5 la distribuye</label>
+
+        <input type="radio" name="p1" id="opc-b" class="entrada-quiz incorrecta">
+        <label for="opc-b" class="caja" onclick="sumarPunto(false)">En RAID 4 no tiene paridad</label>
+
+        <input type="radio" name="p1" id="opc-c" class="entrada-quiz incorrecta">
+        <label for="opc-c" class="caja" onclick="sumarPunto(false)">El RAID 4 usa muchos discos</label>
+
+        <input type="radio" name="p1" id="opc-d" class="entrada-quiz incorrecta">
+        <label for="opc-d" class="caja" onclick="sumarPunto(false)">El RAID 5 es más barato</label>
+    </div>
+
+    <br>
+    <a href="Pregunta 6.html" class="boton-siguiente">Siguiente pregunta →</a>
+</div>
+
+</body>
+</html>
